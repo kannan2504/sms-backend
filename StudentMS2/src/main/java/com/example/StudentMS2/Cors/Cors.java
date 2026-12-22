@@ -14,7 +14,10 @@ public class Cors {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**") // allow all endpoints
-                        .allowedOrigins("http://localhost:5173") // allow React app origin
+                        .allowedOrigins(
+                                "http://localhost:5173",
+                                "https://mnagementsystem.netlify.app"
+                        ) // allow React app origins
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
                         .allowCredentials(true);
